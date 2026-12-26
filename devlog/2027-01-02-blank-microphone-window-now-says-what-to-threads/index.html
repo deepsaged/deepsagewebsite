@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixing the silent treatment in DEStrike · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-02-blank-microphone-window-now-says-what-to-threads/">
+<meta name="description" content="During recent testing, we found the microphone window was appearing completely empty when players were prompted to speak. It turns out there were 4 different instances where the window opened without ">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · DEStrike</p><h1>Fixing the silent treatment in DEStrike</h1>
+
+
+<h3>Bug Hunt: The Case of the Empty Microphone Window</h3>
+<p>In our recent push to polish the player experience in <strong>DEStrike</strong>, we encountered a recurring UI issue regarding the voice input system.</p>
+<p><strong>The Problem</strong><br>Players were encountering a blank microphone window. When the prompt triggered to speak, the UI would appear, but it contained no text or instructions. This left users staring at an empty box, unsure if the system was listening or if they were supposed to perform a specific action.</p>
+<p><strong>The Root Cause</strong><br>Upon investigation, we identified that this wasn&#x27;t a single error, but rather 4 different code paths where the window was being initialized without its corresponding instruction strings. Essentially, the logic for opening the window was functioning, but the UI layer was being told to render nothing.</p>
+<p><strong>The Fix</strong><br>We have refactored the initialization process to make an empty text state impossible. Every instance of the microphone window now pulls the necessary instructions from our localization files. This ensures that every state of the window provides clear guidance in 12 different languages.</p>
+<p>Everything is now functional and included in the current public build. 🛠️</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

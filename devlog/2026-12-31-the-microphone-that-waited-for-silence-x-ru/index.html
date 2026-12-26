@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Исправляем микрофон в Frontera Strike · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2026-12-31-the-microphone-that-waited-for-silence-x-ru/">
+<meta name="description" content="Микрофон больше не висит открытым вечно. Раньше игра замеряла шум только в начале, так что любой грохот после старта считался репликой. Теперь всё под контролем! 🎤">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · Frontera Strike</p><h1>Исправляем микрофон в Frontera Strike</h1>
+
+
+<p>На этой неделе в Frontera Strike мы занимались охотой на баги, которые мешали нормальному прохождению.</p>
+<p>Главная проблема была с микрофоном: игра измеряла уровень фонового шума только один раз при запуске. Если в комнате становилось громче, система ошибочно принимала этот шум за непрерывную речь. В итоге процесс записи не завершался сам собой, создавая кучу лишнего мусора в логах.</p>
+<p>Мы это исправили. Теперь уровень шума учитывается корректно, и микрофон не будет работать бесконечно, пытаясь распознать каждое случайное изменение звука в вашей комнате. Теперь всё работает именно так, как задумано, без лишней активности.</p>
+<p>Свежий билд уже доступен для скачивания — залетайте, тестируйте и проверяйте, как теперь ведет себя аудио! 🕹️</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

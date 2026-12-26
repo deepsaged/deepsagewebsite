@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontera Strike 开发日志：给玩家一个“实体”身体 · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-02-the-hero-finally-owns-its-arms-x-zh-hans/">
+<meta name="description" content="之前的玩家角色其实只是从敌人那里“借”来的一堆方块，而且屏幕上的手臂完全没有连接到身体上。为了修复手臂与影子不匹配的问题，我们换上了一个完整的机器人模型。我们终于给玩家一个身体了，哪怕得用一整个机器人模型才能让影子看起来不像个幽灵。🤖">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · Frontera Strike</p><h1>Frontera Strike 开发日志：给玩家一个“实体”身体</h1>
+
+
+<p>在最近的《Frontera Strike》版本更新中，我们解决了一个非常基础但极其诡异的视觉问题。</p>
+<p><strong>问题回顾：</strong><br>在之前的版本中，玩家的角色模型其实非常“抽象”——本质上是一堆从敌人那里临时借用的方块堆叠而成。更离谱的是，玩家在屏幕上看到的手臂与这个“方块身体”完全是脱节的，两者之间没有任何物理连接。这种不一致导致最直接的后果就是：手臂的动作与地面上的影子完全对不上，看起来就像一只漂浮在空中的幽灵之手。</p>
+<p><strong>解决方案：</strong><br>我们弃用了那套临时方案，直接为玩家引入了一个完整的机器人模型。通过建立完整的骨骼与模型结构，我们成功实现了手臂与躯干的统一，并让影子能够准确地跟随身体动作。现在，你终于可以拥有一个看起来像实体、而不是像一团漂浮肢体的角色了。🛠️</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

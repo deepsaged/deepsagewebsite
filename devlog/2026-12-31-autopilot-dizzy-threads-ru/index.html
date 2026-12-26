@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как мы лечили нервный тик нашего автопилота · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2026-12-31-autopilot-dizzy-threads-ru/">
+<meta name="description" content="Наш мобильный автопилот в DEStrike до этого момента вел себя как гиперактивный ребенок, объевшийся сахара. Он дергался влево-вправо с постоянной скоростью, проверяя цели четыре раза в секунду, и наш р">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · DEStrike</p><h1>Как мы лечили нервный тик нашего автопилота</h1>
+
+
+<h3>Исправляем «конвульсии» автопилота</h3>
+<p>В процессе разработки DEStrike мы столкнулись с забавной, но крайне мешающей геймплею проблемой. Наш мобильный автопилот работал слишком... усердно.</p>
+<p><strong>Что пошло не так?</strong><br>Логика поиска целей работала с частотой четыре раза в секунду. При этом алгоритм поворота не имел никаких ограничений по скорости и плавности. В итоге персонаж просто не мог совершить нормальный маневр: он резко дергался влево и вправо с одинаковой скоростью, пытаясь поймать следующую цель. Это выглядело так, будто раннер пытается исполнить безумный брейк-данс на месте, а не проходит уровень.</p>
+<p><strong>Как мы это исправили?</strong><br>Мы решили, что нашему ИИ-агенту пора попить успокоительного. Вместо резких рывков мы реализовали систему плавных дуг. Теперь мы ввели лимиты на скорость поворота (capped turn rates) и добавили постепенное ускорение.</p>
+<p>Теперь движения стали естественными, а визуальный хаос сменился предсказуемой и приятной траекторией. Обновление уже доступно в публичной сборке — скачивайте, тестируйте и наслаждайтесь плавностью! 🚀</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

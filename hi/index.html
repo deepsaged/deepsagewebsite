@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DeepSage: असली स्किल सीखने के लिए शैक्षिक गेम और क्विज़</title>
+<meta name="description" content="सीखने वाले गेम जो अभी मुफ़्त बीटा में खेले जा सकते हैं: Turing Strike, Frontera Strike, DEStrike। साथ में मुफ़्त क्विज़ और लेख; और गेम विकास में हैं।">
+<meta property="og:title" content="DeepSage: असली स्किल सीखने के लिए शैक्षिक गेम और क्विज़">
+<meta property="og:description" content="सीखने वाले गेम जो अभी मुफ़्त बीटा में खेले जा सकते हैं: Turing Strike, Frontera Strike, DEStrike। साथ में मुफ़्त क्विज़ और लेख; और गेम विकास में हैं।">
+<meta property="og:image" content="https://deepsage.com/assets/og-default.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DeepSage: असली स्किल सीखने के लिए शैक्षिक गेम और क्विज़">
+<meta name="twitter:description" content="सीखने वाले गेम जो अभी मुफ़्त बीटा में खेले जा सकते हैं: Turing Strike, Frontera Strike, DEStrike। साथ में मुफ़्त क्विज़ और लेख; और गेम विकास में हैं।">
+<meta name="twitter:image" content="https://deepsage.com/assets/og-default.png">
+<link rel="canonical" href="https://deepsage.com/hi/"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "logo": "https://deepsage.com/assets/logo.webp", "name": "DeepSage", "sameAs": ["https://www.youtube.com/@deepsagemain"], "url": "https://deepsage.com"}</script><link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<link rel="alternate" hreflang="en" href="https://deepsage.com/">
+<link rel="alternate" hreflang="es" href="https://deepsage.com/es/">
+<link rel="alternate" hreflang="de" href="https://deepsage.com/de/">
+<link rel="alternate" hreflang="ru" href="https://deepsage.com/ru/">
+<link rel="alternate" hreflang="uk" href="https://deepsage.com/uk/">
+<link rel="alternate" hreflang="zh-Hans" href="https://deepsage.com/zh-Hans/">
+<link rel="alternate" hreflang="hi" href="https://deepsage.com/hi/">
+<link rel="alternate" hreflang="x-default" href="https://deepsage.com/"><style>
+  /* ── Homepage-only styles ──
+     The front-page grid, panels and deck are shared rules in site.css
+     (docs/sdd/2026-10-17-dense-layout.md). Only the star field lives here:
+     it is a fixed background behind the whole page, not a screen of its own. */
+  #starCanvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  .home-skills-group {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 0 0 6px;
+  }
+  .home-skill-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 0;
+  }
+  .home-skill-links a {
+    border: 1px solid #d9b97833;
+    border-radius: 3px;
+    padding: 4px 10px;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--text);
+  }
+  .home-skill-links a:hover { border-color: var(--gold); opacity: 1; }
+  .home-panel .section-title { font-size: 22px; margin: 0 0 10px; }
+</style><script src="/assets/js/generated/6af1da928bcbbb97.js"></script><script src="/assets/js/generated/3be2650171b52938.js"></script><script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "hi";
+  </script><script src="/assets/js/lang-preference.js"></script><script src="/assets/js/ab-experiments.js"></script><script src="/assets/js/engagement.js" defer></script><script src="/assets/js/generated/f24451bbb652d249.js"></script></head>
+<body>
+<section class="page-container">
+<div class="page-grad-top"></div>
+<div class="page-grad-bottom"></div>
+<div class="page-content">
+<div class="top-banner" id="topBanner">
+<span class="top-banner-text">DeepSage के बीटा गेम और किताबें खेलें: Windows और Linux के लिए <a href="/hi/launcher/" class="top-banner-link">मुफ़्त Deepsage Launcher</a> मोबाइल और PC के लिए।</span>
+</div>
+<div class="page-header">
+<div class="header-brand">
+<a href="/hi/" class="page-logo-link" aria-label="DeepSage home"><img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a>
+<nav class="header-nav" aria-label="Main">
+<a class="header-nav-link" href="/hi/games/">खेल</a>
+<a class="header-nav-link" href="/hi/books/">किताबें</a>
+</nav>
+</div>
+<div class="header-controls">
+<a class="header-install" href="/hi/launcher/"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>DeepSage इंस्टॉल करें</a>
+<div class="header-social">
+<a class="header-social-link" href="https://www.youtube.com/@DeepSageMain" target="_blank" rel="noopener me" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.5V8.5l6.3 3.5-6.3 3.5Z"/></svg></a>
+<a class="header-social-link" href="https://www.instagram.com/deepsaged/" target="_blank" rel="noopener me" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 2 .3 2.4.5.6.2 1 .5 1.5 1 .4.4.7.8 1 1.5.2.4.4 1.2.5 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 2-.5 2.4-.2.6-.5 1-1 1.5-.4.4-.8.7-1.5 1-.4.2-1.2.4-2.4.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.3-2.4-.5-.6-.2-1-.5-1.5-1-.4-.4-.7-.8-1-1.5-.2-.4-.4-1.2-.5-2.4-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.3-2 .5-2.4.2-.6.5-1 1-1.5.4-.4.8-.7 1.5-1 .4-.2 1.2-.4 2.4-.5C8.4 2.2 8.8 2.2 12 2.2Zm0 1.8c-3.1 0-3.5 0-4.7.1-1 0-1.6.2-1.9.4-.5.2-.8.4-1.2.7-.3.4-.5.7-.7 1.2-.1.3-.3.9-.4 1.9-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c0 1 .2 1.6.4 1.9.2.5.4.8.7 1.2.4.3.7.5 1.2.7.3.1.9.3 1.9.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1 0 1.6-.2 1.9-.4.5-.2.8-.4 1.2-.7.3-.4.5-.7.7-1.2.1-.3.3-.9.4-1.9.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c0-1-.2-1.6-.4-1.9-.2-.5-.4-.8-.7-1.2-.4-.3-.7-.5-1.2-.7-.3-.1-.9-.3-1.9-.4-1.2-.1-1.6-.1-4.7-.1Zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Zm5.1-2.9a1.1 1.1 0 1 1 0 2.3 1.1 1.1 0 0 1 0-2.3Z"/></svg></a>
+<a class="header-social-link" href="https://www.threads.com/@deepsaged" target="_blank" rel="noopener me" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12.2 24c-3.4 0-6-1-7.9-2.9C2.4 19.1 1.4 16.2 1.4 12.3v-.6c0-3.9 1-6.7 3-8.7C6.3 1 8.9 0 12.2 0h.1c2.6 0 4.8.7 6.5 2 1.5 1.2 2.6 2.9 3.2 5l-2.5.7c-.5-1.6-1.3-2.9-2.4-3.7-1.2-1-2.7-1.4-4.8-1.4h-.1c-2.5 0-4.5.8-5.9 2.3-1.3 1.5-2 3.7-2 6.5v.6c0 2.8.7 5 2 6.5 1.4 1.5 3.4 2.3 5.9 2.3 2.1 0 3.7-.5 4.8-1.4a4 4 0 0 0 1.5-2.9c0-1-.3-1.8-1-2.5a5 5 0 0 0-.8-.6c-.2 1.4-.7 2.5-1.5 3.4-1 1.1-2.4 1.7-4.1 1.7-1.3 0-2.5-.4-3.3-1.1a3.7 3.7 0 0 1-1.3-2.9c0-1.2.5-2.3 1.4-3 1-.8 2.3-1.2 4-1.2.9 0 1.7.1 2.5.3 0-.9-.3-1.6-.8-2-.5-.5-1.3-.8-2.3-.8-1.3 0-2.4.4-3.4 1.3l-1.7-1.8c1.4-1.3 3.1-2 5.1-2 1.7 0 3.1.5 4.1 1.5 1 .9 1.5 2.2 1.6 3.9.9.4 1.6.8 2.2 1.4 1 1 1.6 2.3 1.6 3.9 0 1.7-.7 3.2-2.1 4.4-1.5 1.4-3.6 2.1-6.2 2.1Zm-.6-9.4c-1 0-1.8.2-2.3.6-.4.3-.6.7-.6 1.2 0 .5.2.9.6 1.2.4.3 1 .5 1.6.5 1 0 1.8-.3 2.4-1 .5-.5.7-1.3.8-2.3-.7-.2-1.6-.2-2.5-.2Z"/></svg></a>
+<a class="header-social-link" href="https://x.com/deepsagemain" target="_blank" rel="noopener me" aria-label="X" title="X"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M18.2 2h3.3l-7.2 8.3L23 22h-6.6l-5.2-6.8L5.3 22H2l7.7-8.8L2 2h6.8l4.7 6.2L18.2 2Zm-1.2 18h1.8L7.1 4h-2l12 16Z"/></svg></a>
+</div>
+<div class="lang-switcher">
+<button class="lang-switcher-btn" onclick="toggleLangMenu()" type="button" aria-label="हिन्दी" title="हिन्दी"><svg class="lang-switcher-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg></button>
+<div id="lang-dropdown" class="lang-dropdown">
+<a href="https://deepsage.com/" class="lang-option" data-lang="en" onclick="return dsSwitchLang(event, 'en', 'https://deepsage.com/')">English</a>
+<a href="https://deepsage.com/es/" class="lang-option" data-lang="es" onclick="return dsSwitchLang(event, 'es', 'https://deepsage.com/es/')">Español</a>
+<a href="https://deepsage.com/de/" class="lang-option" data-lang="de" onclick="return dsSwitchLang(event, 'de', 'https://deepsage.com/de/')">Deutsch</a>
+<a href="https://deepsage.com/ru/" class="lang-option" data-lang="ru" onclick="return dsSwitchLang(event, 'ru', 'https://deepsage.com/ru/')">Русский</a>
+<a href="https://deepsage.com/uk/" class="lang-option" data-lang="uk" onclick="return dsSwitchLang(event, 'uk', 'https://deepsage.com/uk/')">Українська</a>
+<a href="https://deepsage.com/zh-Hans/" class="lang-option" data-lang="zh-Hans" onclick="return dsSwitchLang(event, 'zh-Hans', 'https://deepsage.com/zh-Hans/')">简体中文</a>
+<a href="https://deepsage.com/hi/" class="lang-option lang-option-active" data-lang="hi" onclick="return dsSwitchLang(event, 'hi', 'https://deepsage.com/hi/')">हिन्दी</a>
+</div>
+</div>
+</div>
+</div>
+<canvas id="starCanvas"></canvas>
+<section class="home-deck">
+<h1 class="page-title">शैक्षिक गेम से असली स्किल सीखें</h1>
+<p>अभी मुफ़्त बीटा में उपलब्ध: Turing Strike, Frontera Strike, DEStrike। आप बोलकर जवाब देते हैं, और सही जवाब आपको लड़ाई में बनाए रखते हैं। क्विज़ और लेख भी मुफ़्त हैं।</p>
+</section>
+<section class="home-playable" aria-label="मुफ़्त बीटा, अभी उपलब्ध">
+<aside class="game-invite"><a href="/hi/games/turing-strike/">
+<img src="/catalog/games/turing-strike/gameplay/shot-1.webp" alt="Turing Strike - गेमप्ले 1" loading="lazy" width="1280" height="720">
+<span class="game-invite-text"><span class="game-invite-free">मुफ़्त बीटा, अभी खेलें</span>
+<strong>Turing Strike</strong>
+<span class="game-invite-hook">एक फ़र्स्ट-पर्सन शूटर जो सिखाता है कि AI असल में कैसे काम करता है। कान में एक आवाज़ सवाल पूछती है, आप बोलकर जवाब देते हैं, और सही जवाब आपको ज़िंदा रखते हैं।</span>
+<span class="game-invite-link">गेम देखें</span></span></a></aside>
+<aside class="game-invite"><a href="/hi/games/frontera-strike/">
+<img src="/catalog/games/frontera-strike/gameplay/shot-1.webp" alt="Frontera Strike - गेमप्ले 1" loading="lazy" width="1280" height="720">
+<span class="game-invite-text"><span class="game-invite-free">मुफ़्त बीटा, अभी खेलें</span>
+<strong>Frontera Strike</strong>
+<span class="game-invite-hook">एक फ़र्स्ट-पर्सन शूटर जो आपको स्पेनिश सिखाता है। कान में एक आवाज़ सवाल पूछती है, आप बोलकर जवाब देते हैं, और सही जवाब आपको ज़िंदा रखते हैं।</span>
+<span class="game-invite-link">गेम देखें</span></span></a></aside>
+<aside class="game-invite"><a href="/hi/games/destrike/">
+<img src="/catalog/games/destrike/gameplay/shot-1.webp" alt="DEStrike - गेमप्ले 1" loading="lazy" width="1280" height="720">
+<span class="game-invite-text"><span class="game-invite-free">मुफ़्त बीटा, अभी खेलें</span>
+<strong>DEStrike</strong>
+<span class="game-invite-hook">एक फ़र्स्ट-पर्सन शूटर जो आपको जर्मन सिखाता है। कान में एक आवाज़ सवाल पूछती है, आप बोलकर जवाब देते हैं, और सही जवाब आपको ज़िंदा रखते हैं।</span>
+<span class="game-invite-link">गेम देखें</span></span></a></aside>
+</section>
+<section id="latest-content">
+<h2 class="section-bar">नए मुफ्त लेख और क्विज़</h2>
+<!-- LATEST_CONTENT_START -->
+<div class="front-grid">
+<a class="front-lead" href="/hi/article/analyzing-the-1518-dancing-plague-as-mass-psychogenic-illness/">
+<img src="/hi/article/analyzing-the-1518-dancing-plague-as-mass-psychogenic-illness/hero.webp" alt="1518 के नृत्य-महामारी का सामूहिक मनोदैहिक बीमारी के रूप में विश्लेषण।">
+<div class="front-lead-body">
+<span class="content-card-badge">लेख</span>
+<div class="front-lead-title">1518 के नृत्य-महामारी का सामूहिक मनोदैहिक बीमारी के रूप में विश्लेषण।</div>
+<div class="front-lead-preview">स्ट्रैसबर्ग में सामूहिक नृत्य के रूप में सामने आए महामारी की घटनाओं का अध्ययन और इसके प्रसार की व्याख्या करने वाले मनोवैज्ञानिक सिद्धांतों का विश्लेषण।</div>
+</div>
+</a>
+<div class="front-rail">
+<a class="front-rail-item" href="/hi/quiz/the-strasbourg-shuffle-the-1518-dancing-plague/">
+<img src="/hi/quiz/the-strasbourg-shuffle-the-1518-dancing-plague/hero.webp" alt="स्ट्रासबर्ग का नृत्य-प्रदर्सन: 1518 का नृत्य-महामारी" loading="lazy">
+<div class="front-rail-text">
+<span class="content-card-badge">प्रश्नोत्तरी</span>
+<div class="front-rail-title">स्ट्रासबर्ग का नृत्य-प्रदर्सन: 1518 का नृत्य-महामारी</div>
+</div>
+</a>
+<a class="front-rail-item" href="/hi/article/the-high-altitude-balloon-and-the-invisible-sculptor/">
+<img src="/hi/article/the-high-altitude-balloon-and-the-invisible-sculptor/hero.webp" alt="उच्च-ऊंचाई वाला गुब्बारा और अदृश्य मूर्तिकार।" loading="lazy">
+<div class="front-rail-text">
+<span class="content-card-badge">लेख</span>
+<div class="front-rail-title">उच्च-ऊंचाई वाला गुब्बारा और अदृश्य मूर्तिकार।</div>
+</div>
+</a>
+<a class="front-rail-item" href="/hi/article/roman-aqueducts-gravity-physics-and-the-original-high-pressure-plumbing/">
+<img src="/hi/article/roman-aqueducts-gravity-physics-and-the-original-high-pressure-plumbing/hero.webp" alt="रोमन जल-पवहन प्रणाली: गुरुत्वाकर्षण, भौतिकी और मूल उच्च-दबाव वाली जल-वितरण प्रणाली।" loading="lazy">
+<div class="front-rail-text">
+<span class="content-card-badge">लेख</span>
+<div class="front-rail-title">रोमन जल-पवहन प्रणाली: गुरुत्वाकर्षण, भौतिकी और मूल उच्च-दबाव वाली जल-वितरण प्रणाली।</div>
+</div>
+</a>
+<a class="front-rail-item" href="/hi/quiz/the-gravity-defying-roman-aqueduct/">
+<img src="/hi/quiz/the-gravity-defying-roman-aqueduct/hero.webp" alt="गुरुत्वाकर्षण को चुनौती देने वाला रोमन जलसेतु।" loading="lazy">
+<div class="front-rail-text">
+<span class="content-card-badge">प्रश्नोत्तरी</span>
+<div class="front-rail-title">गुरुत्वाकर्षण को चुनौती देने वाला रोमन जलसेतु।</div>
+</div>
+</a>
+</div>
+</div>
+<div class="card-grid">
+<a class="content-card" href="/hi/article/the-disappearing-blue-of-medieval-frescoes/">
+<img class="content-card-thumb" src="/hi/article/the-disappearing-blue-of-medieval-frescoes/hero.webp" alt="मध्यकालीन भित्तिचित्रों में से लुप्त होती नीली रंगत" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">लेख</span>
+<div class="content-card-title">मध्यकालीन भित्तिचित्रों में से लुप्त होती नीली रंगत</div>
+<div class="content-card-preview">इतिहास में सबसे महंगे रंग धीरे-धीरे हमारी नज़रों से ओझल क्यों हो रहे हैं।</div>
+</div>
+</a>
+<a class="content-card" href="/hi/quiz/the-secret-chemistry-of-pigments/">
+<img class="content-card-thumb" src="/hi/quiz/the-secret-chemistry-of-pigments/hero.webp" alt="रंगों का गुप्त रसायन।" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">प्रश्नोत्तरी</span>
+<div class="content-card-title">रंगों का गुप्त रसायन।</div>
+<div class="content-card-preview">यदि आप एक कला संरक्षण विशेषज्ञ हैं और किसी पुरानी भित्तिचित्र पर मौजूद एक रहस्यमय रंगद्रव्य की पहचान करने का प्रयास कर रहे हैं, बिना उसे नष्ट किए, तो आप उसकी कंपन स्पेक्ट्रम का विश्लेषण करने के लिए कौन सी वैज्ञानिक तकनीक का उपयोग करेंगे?</div>
+</div>
+</a>
+<a class="content-card" href="/hi/article/the-4-565-billion-year-old-chemical-mystery/">
+<img class="content-card-thumb" src="/hi/article/the-4-565-billion-year-old-chemical-mystery/hero.webp" alt="4.565 अरब वर्ष पुराने रासायनिक रहस्य" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">लेख</span>
+<div class="content-card-title">4.565 अरब वर्ष पुराने रासायनिक रहस्य</div>
+<div class="content-card-preview">वैज्ञानिक प्राचीन अंतरिक्षीय चट्टानों का अध्ययन कर रहे हैं ताकि यह पता लगाया जा सके कि प्रारंभिक सौर प्रणाली की रासायनिक संरचना इतनी अलग क्यों है, और क्या यह किसी प्रकार की ब्रह्मांडीय निर्माण त्रुटि का परिणाम है।</div>
+</div>
+</a>
+<a class="content-card" href="/hi/quiz/cosmic-chemistry-the-early-solar-system/">
+<img class="content-card-thumb" src="/hi/quiz/cosmic-chemistry-the-early-solar-system/hero.webp" alt="ब्रह्मांडीय रसायन विज्ञान: प्रारंभिक सौर मंडल" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">प्रश्नोत्तरी</span>
+<div class="content-card-title">ब्रह्मांडीय रसायन विज्ञान: प्रारंभिक सौर मंडल</div>
+<div class="content-card-preview">यदि आप किसी प्रयोगशाला में उपलब्ध सबसे प्राचीन चट्टानी नमूने की तलाश में हैं, ताकि यह अध्ययन किया जा सके कि हमारे सौर मंडल की शुरुआत कैसे हुई, तो आपको सबसे पहले किस प्रकार का उल्कापिंड लेना चाहिए?</div>
+</div>
+</a>
+<a class="content-card" href="/hi/article/the-1953-twist-how-physics-cracked-the-genetic-code/">
+<img class="content-card-thumb" src="/hi/article/the-1953-twist-how-physics-cracked-the-genetic-code/hero.webp" alt="1953 का निर्णायक मोड़: भौतिकी ने कैसे आनुवंशिक कोड को सुलझाया।" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">लेख</span>
+<div class="content-card-title">1953 का निर्णायक मोड़: भौतिकी ने कैसे आनुवंशिक कोड को सुलझाया।</div>
+<div class="content-card-preview">जब हम बड़े भाषा मॉडल (एलएलएम) बना रहे थे, उससे पहले वैज्ञानिक एक्स-रे का उपयोग करके सबसे महत्वपूर्ण सॉफ्टवेयर को समझने की कोशिश कर रहे थे: यानी जीवन।</div>
+</div>
+</a>
+<a class="content-card" href="/hi/quiz/the-double-helix-detective-story/">
+<img class="content-card-thumb" src="/hi/quiz/the-double-helix-detective-story/hero.webp" alt="दोहरे हेलिक्स का जासूसी वृत्तांत" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">प्रश्नोत्तरी</span>
+<div class="content-card-title">दोहरे हेलिक्स का जासूसी वृत्तांत</div>
+<div class="content-card-preview">इससे पहले कि हम यह जान पाते कि यह जीवन का आधार है, 1920 के दशक में वैज्ञानिकों का मानना था कि जीन बनाने वाला वास्तविक पदार्थ क्या था?</div>
+</div>
+</a>
+<a class="content-card" href="/hi/article/the-electric-sculptures-hiding-in-your-sand/">
+<img class="content-card-thumb" src="/hi/article/the-electric-sculptures-hiding-in-your-sand/hero.webp" alt="आपके रेत में छिपे हुए विद्युत मूर्तियां" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">लेख</span>
+<div class="content-card-title">आपके रेत में छिपे हुए विद्युत मूर्तियां</div>
+<div class="content-card-preview">क्या आपने कभी सोचा है कि जब बिजली की एक चमक रेत के ढेर से टकराती है तो क्या होता है?</div>
+</div>
+</a>
+<a class="content-card" href="/hi/quiz/the-electric-spark-a-quiz-on-fulgurites/">
+<img class="content-card-thumb" src="/hi/quiz/the-electric-spark-a-quiz-on-fulgurites/hero.webp" alt="विद्युत चिंगारी: फुलगुराइट पर आधारित एक प्रश्नोत्तरी" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">प्रश्नोत्तरी</span>
+<div class="content-card-title">विद्युत चिंगारी: फुलगुराइट पर आधारित एक प्रश्नोत्तरी</div>
+<div class="content-card-preview">किसी फुलगुराइट को बनाने के लिए अचानक और तीव्र गर्मी की आवश्यकता क्यों होती है, इसके पीछे का मूल कारण क्या है?</div>
+</div>
+</a>
+<a class="content-card" href="/hi/article/the-antikythera-mechanism-a-2-000-year-old-computer-that-shouldn-t-exist/">
+<img class="content-card-thumb" src="/hi/article/the-antikythera-mechanism-a-2-000-year-old-computer-that-shouldn-t-exist/hero.webp" alt="एंटीकाइथेरा यंत्र: एक 2,000 साल पुराना कंप्यूटर, जिसका अस्तित्व में होना संभव नहीं था।" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">लेख</span>
+<div class="content-card-title">एंटीकाइथेरा यंत्र: एक 2,000 साल पुराना कंप्यूटर, जिसका अस्तित्व में होना संभव नहीं था।</div>
+<div class="content-card-preview">प्राचीन यूनानी सभ्यता में एक जटिल विभेदक गति वाला उपकरण इस्तेमाल किया जाता था, जिसके बारे में माना जाता है कि इसे एक सहस्राब्दी बाद बनाया गया था।</div>
+</div>
+</a>
+<a class="content-card" href="/hi/quiz/the-antikythera-mechanism-ancient-tech-or-time-travel/">
+<img class="content-card-thumb" src="/hi/quiz/the-antikythera-mechanism-ancient-tech-or-time-travel/hero.webp" alt="एंटीकाइथेरा तंत्र: प्राचीन तकनीक या समय यात्रा?" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">प्रश्नोत्तरी</span>
+<div class="content-card-title">एंटीकाइथेरा तंत्र: प्राचीन तकनीक या समय यात्रा?</div>
+<div class="content-card-preview">वैज्ञानिक जाँच के संदर्भ में, एक ‘परखने योग्य’ परिकल्पना का प्राथमिक उद्देश्य क्या है?</div>
+</div>
+</a>
+<a class="content-card" href="/hi/article/the-lost-mathematics-of-alexandria/">
+<img class="content-card-thumb" src="/hi/article/the-lost-mathematics-of-alexandria/hero.webp" alt="अलेक्जेंड्रिया की खोई हुई गणितीय विद्या" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">लेख</span>
+<div class="content-card-title">अलेक्जेंड्रिया की खोई हुई गणितीय विद्या</div>
+<div class="content-card-preview">हम अक्सर कल्पना करते हैं कि अलेक्जेंड्रिया की लाइब्रेरी में रखी सभी गुप्त बातें आग में नष्ट हो गईं, लेकिन असली त्रासदी यह है कि कितनी सारी जानकारी धीरे-धीरे गायब हो गई।</div>
+</div>
+</a>
+<a class="content-card" href="/hi/quiz/lost-wonders-the-mathematics-of-alexandria/">
+<img class="content-card-thumb" src="/hi/quiz/lost-wonders-the-mathematics-of-alexandria/hero.webp" alt="खोई हुई अद्भुत चीजें: अलेक्जेंड्रिया की गणितीय विरासत" loading="lazy">
+<div class="content-card-body">
+<span class="content-card-badge">प्रश्नोत्तरी</span>
+<div class="content-card-title">खोई हुई अद्भुत चीजें: अलेक्जेंड्रिया की गणितीय विरासत</div>
+<div class="content-card-preview">यदि आप प्राचीन अलेक्जेंड्रिया में होते और केवल त्रिभुज की भुजाओं की लंबाई का उपयोग करके उसके क्षेत्रफल की गणना करनी होती, तो आप किस गणितज्ञ के सूत्र का उपयोग करते?</div>
+</div>
+</a>
+</div>
+<!-- LATEST_CONTENT_END -->
+</section>
+<section class="home-panels">
+<div class="home-panel game-explainer">
+<h2 class="section-title">DeepSage क्या है?</h2>
+<p>DeepSage <strong>सिखाने वाले गेम</strong> बनाता है। ये अभी मुफ़्त बीटा में खेले जा सकते हैं: Turing Strike, Frontera Strike, DEStrike। एक आवाज़ सवाल पूछती है, आप बोलकर जवाब देते हैं, और सही जवाब पर हेल्थ, गोला-बारूद और पैसे मिलते हैं।</p>
+<p>और <strong>गेम</strong> बन रहे हैं, हर एक किसी असली कौशल पर, और पहली कहानी-आधारित <strong>किताबें</strong> भी बीटा में हैं। सब कुछ Windows, Linux और Android के मुफ़्त DeepSage Launcher से इंस्टॉल होता है।</p>
+<p>मुफ़्त <strong>लेख और क्विज़</strong> के लिए कुछ इंस्टॉल नहीं करना पड़ता: वे टेक, AI और विज्ञान की ज़रूरी बातें समझाते हैं।</p>
+</div>
+<div class="home-panel home-skills">
+<h2 class="section-title">वे स्किल जिन पर हमारे गेम बनेंगे</h2>
+<div class="home-skills-columns">
+<div>
+<h3 class="home-skills-group">AI और डेटा</h3>
+<p class="home-skill-links"><a href="/hi/skills/artificial-intelligence-literacy/">AI साक्षरता</a><a href="/hi/skills/machine-learning-engineering/">मशीन लर्निंग इंजीनियरिंग</a><a href="/hi/skills/prompt-engineering/">प्रॉम्प्ट इंजीनियरिंग</a><a href="/hi/skills/data-literacy/">डेटा साक्षरता</a><a href="/hi/skills/data-analytics/">डेटा एनालिटिक्स</a><a href="/hi/skills/data-visualization/">डेटा विज़ुअलाइज़ेशन</a></p>
+</div>
+<div>
+<h3 class="home-skills-group">सोच और निर्णय</h3>
+<p class="home-skill-links"><a href="/hi/skills/critical-thinking/">आलोचनात्मक सोच</a><a href="/hi/skills/analytical-problem-solving/">विश्लेषणात्मक समस्या समाधान</a><a href="/hi/skills/creative-thinking/">रचनात्मक सोच</a><a href="/hi/skills/complex-decision-making/">जटिल निर्णय लेना</a></p>
+</div>
+<div>
+<h3 class="home-skills-group">टेक्नोलॉजी और इंजीनियरिंग</h3>
+<p class="home-skill-links"><a href="/hi/skills/cybersecurity-management/">साइबर सुरक्षा प्रबंधन</a><a href="/hi/skills/data-privacy-strategy/">डेटा गोपनीयता रणनीति</a><a href="/hi/skills/cloud-infrastructure/">क्लाउड इंफ्रास्ट्रक्चर</a><a href="/hi/skills/software-architecture/">सॉफ़्टवेयर आर्किटेक्चर</a><a href="/hi/skills/devops-engineering/">DevOps इंजीनियरिंग</a><a href="/hi/skills/full-stack-development/">फ़ुल स्टैक डेवलपमेंट</a><a href="/hi/skills/ux-design/">UX डिज़ाइन</a></p>
+</div>
+<div>
+<h3 class="home-skills-group">बिज़नेस और मैनेजमेंट</h3>
+<p class="home-skill-links"><a href="/hi/skills/product-management/">प्रोडक्ट मैनेजमेंट</a><a href="/hi/skills/project-management/">प्रोजेक्ट मैनेजमेंट</a><a href="/hi/skills/digital-marketing-strategy/">डिजिटल मार्केटिंग रणनीति</a><a href="/hi/skills/search-engine-optimization/">सर्च इंजन ऑप्टिमाइज़ेशन (SEO)</a><a href="/hi/skills/financial-literacy/">वित्तीय साक्षरता</a><a href="/hi/skills/strategic-planning/">रणनीतिक योजना</a><a href="/hi/skills/risk-management/">जोखिम प्रबंधन</a></p>
+</div>
+<div>
+<h3 class="home-skills-group">लोग और व्यक्तिगत विकास</h3>
+<p class="home-skill-links"><a href="/hi/skills/leadership/">नेतृत्व</a><a href="/hi/skills/emotional-intelligence/">भावनात्मक बुद्धिमत्ता</a><a href="/hi/skills/team-collaboration/">टीम वर्क</a><a href="/hi/skills/conflict-resolution/">विवाद समाधान</a><a href="/hi/skills/adaptability/">अनुकूलनशीलता</a><a href="/hi/skills/lifelong-learning/">आजीवन सीखना</a></p>
+</div>
+</div>
+</div>
+<div class="home-panel home-skills home-languages">
+<h2 class="section-title">खेल-खेल में विदेशी भाषा सीखें</h2>
+<p>दुनिया की 10 सबसे ज़्यादा सीखी जाने वाली भाषाएँ, गेम और क्विज़ के साथ अभ्यास करें।</p>
+<p class="home-skill-links"><a href="/hi/skills/english/">अंग्रेज़ी सीखें</a><a href="/hi/skills/spanish/">स्पेनिश सीखें</a><a href="/hi/skills/french/">फ़्रेंच सीखें</a><a href="/hi/skills/japanese/">जापानी सीखें</a><a href="/hi/skills/german/">जर्मन सीखें</a><a href="/hi/skills/korean/">कोरियाई सीखें</a><a href="/hi/skills/italian/">इतालवी सीखें</a><a href="/hi/skills/chinese/">चीनी सीखें</a><a href="/hi/skills/portuguese/">पुर्तगाली सीखें</a><a href="/hi/skills/hindi/">हिंदी सीखें</a></p>
+</div>
+</section>
+<div class="page-footer">
+<div class="footer-links">
+<a href="/hi/">घर</a>
+<span class="footer-divider">·</span>
+<a href="/hi/article/">लेख</a>
+<span class="footer-divider">·</span>
+<a href="/hi/quiz/">प्रश्नोत्तरी</a>
+<span class="footer-divider">·</span>
+<a href="/hi/skills/">कौशल</a>
+<span class="footer-divider">·</span>
+<a href="/tags/">टैग</a>
+<span class="footer-divider">·</span>
+<a href="/hi/games/">खेल</a>
+<span class="footer-divider">·</span>
+<a href="/devlog/">डेवलॉग</a>
+<span class="footer-divider">·</span>
+<a href="/hi/books/">किताबें</a>
+<span class="footer-divider">·</span>
+<a href="/hi/launcher/">डेस्कटॉप ऐप</a>
+</div>
+<div class="footer-legal">
+<a href="/privacy-policy/">गोपनीयता नीति</a>
+<span class="footer-divider">·</span>
+<a href="/terms-of-service/">सेवा की शर्तें</a>
+<span class="footer-divider">·</span>
+<a href="/cookie-policy/">कुकी नीति</a>
+<span class="footer-divider">·</span>
+<a href="/contact/">संपर्क</a>
+<span class="footer-divider">·</span>
+<a href="/impressum/">Impressum</a>
+<span class="footer-divider">·</span>
+<a href="#" id="cookiePrefsLink">कुकी प्राथमिकताएँ</a>
+</div>
+<p class="footer-copyright">डीपसेज · © 2026</p>
+</div>
+</div>
+</section>
+<div id="cookieBanner">
+<div class="cookie-banner-container">
+<div class="cookie-banner-text">
+केवल सहमति से (कभी भी वापस लें) वैकल्पिक Google Analytics कुकीज़ साइट का उपयोग मापती हैं। डेटा अमेरिका जा सकता है। <a href="/privacy-policy/" target="_blank">गोपनीयता</a> · <a href="/cookie-policy/" target="_blank">कुकीज़</a> · <button type="button" id="cookieCustomize">अनुकूलित करें</button>
+</div>
+<div class="cookie-banner-buttons">
+<button id="cookieReject">सभी अस्वीकार करें</button>
+<button id="cookieAccept">सभी स्वीकार करें</button>
+</div>
+</div>
+</div>
+<div id="cookieModal">
+<div class="cookie-modal-content">
+<h2>कुकी प्राथमिकताएँ</h2>
+<div class="cookie-preference">
+<input type="checkbox" id="cookieEssential" checked disabled>
+<label for="cookieEssential">आवश्यक</label>
+</div>
+<div class="cookie-preference-description">
+साइट की बुनियादी कार्यक्षमता के लिए आवश्यक (हमेशा सक्रिय)।
+</div>
+<div class="cookie-preference">
+<input type="checkbox" id="cookieAnalytics">
+<label for="cookieAnalytics">विश्लेषण</label>
+</div>
+<div class="cookie-preference-description">
+यह हमें यह समझने में मदद करता है कि आप साइट का उपयोग कैसे करते हैं, ताकि हम आपके अनुभव को बेहतर बना सकें।
+</div>
+<div class="cookie-modal-buttons">
+<button id="cookieModalCancel">रद्द करें</button>
+<button id="cookieModalSave">चयनों को सहेजें</button>
+</div>
+</div>
+</div><script src="/assets/js/generated/0befd7597c6f1e22.js"></script><script>
+  window.dsReleasedItems = {"book": " \u0905\u092c \u0909\u092a\u0932\u092c\u094d\u0927 \u0939\u0948\u0964 \u092f\u0939 \u0906\u092a\u0915\u0940 \u0935\u093f\u0936\u0932\u093f\u0938\u094d\u091f \u092e\u0947\u0902 \u0925\u093e\u0964", "dismiss": "\u092c\u0902\u0926 \u0915\u0930\u0947\u0902", "game": " \u0905\u092c \u0909\u092a\u0932\u092c\u094d\u0927 \u0939\u0948\u0964 \u092f\u0939 \u0906\u092a\u0915\u0940 \u0935\u093f\u0936\u0932\u093f\u0938\u094d\u091f \u092e\u0947\u0902 \u0925\u093e\u0964", "items": [{"id": "game:turing-strike", "kind": "game", "title": "Turing Strike", "url": "/hi/games/turing-strike/"}, {"id": "game:frontera-strike", "kind": "game", "title": "Frontera Strike", "url": "/hi/games/frontera-strike/"}, {"id": "game:destrike", "kind": "game", "title": "DEStrike", "url": "/hi/games/destrike/"}, {"id": "book:artificial-intelligence-literacy", "kind": "book", "title": "\u0935\u0939 \u092e\u0936\u0940\u0928 \u091c\u094b \u0905\u0928\u0941\u092e\u093e\u0928 \u0932\u0917\u093e\u0924\u0940 \u0925\u0940", "url": "/hi/books/artificial-intelligence-literacy/"}, {"id": "book:the-last-card-of-teotihuacan", "kind": "book", "title": "\u0924\u0947\u0913\u0924\u093f\u0939\u0941\u0906\u0915\u093e\u0928 \u0915\u093e \u0906\u0916\u093c\u093f\u0930\u0940 \u0915\u093e\u0930\u094d\u0921", "url": "/hi/books/the-last-card-of-teotihuacan/"}, {"id": "book:the-tenth-deck", "kind": "book", "title": "\u0926\u0938\u0935\u093e\u0901 \u0921\u0947\u0915", "url": "/hi/books/the-tenth-deck/"}]};
+</script><script src="/assets/js/wishlist-local.js?v=5316a3059b" defer></script><script src="/assets/js/generated/60f64805f674428c.js"></script></body>
+</html>

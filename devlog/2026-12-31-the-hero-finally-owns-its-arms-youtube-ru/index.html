@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Исправили тело игрока в Frontera Strike · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2026-12-31-the-hero-finally-owns-its-arms-youtube-ru/">
+<meta name="description" content="Раньше вместо игрока была просто стопка коробок, а руки на экране вообще не были привязаны к телу. Из-за этого тень жила своей жизнью и не соответствовала тому, что мы видели. Мы заменили этот «конструктор» на полноценную модель робота, чтобы руки, тело и тень наконец-то совпали. На скриншоте видно сравнение: слева — старый вариант, справа — новый персонаж в тактической броне. Наконец-то у игрока появилось тело, пусть даже нам пришлось использовать робота, лишь бы тень не выглядела как призрак. 
+
+Игра доступна для скачивания прямо сейчас 👇
+
+#DeepSage #FronteraStrike 🤖
+
+https://deepsage.com/ru/games/frontera-strike/?utm_source=youtube_ru&amp;utm_medium=social&amp;utm_campaign=devlog&amp;utm_content=2026-12-31-the-hero-finally-owns-its-arms-youtube-ru">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · Frontera Strike</p><h1>Исправили тело игрока в Frontera Strike</h1>
+
+<figure><img src="img_bip_1.webp" alt="A side-by-side comparison showing a white and black robotic character and a human character in tactical gear both aiming pistols." loading="lazy" style="max-width:100%;border-radius:8px"></figure>
+<figure><img src="img_bip_2.webp" alt="Two character models, one male and one female, wearing futuristic tactical armor and headsets, are posing while aiming pistols." loading="lazy" style="max-width:100%;border-radius:8px"></figure>
+<h3>Кейс: Исправление визуального несоответствия персонажа</h3>
+<p><strong>Проблема</strong><br>В предыдущей версии билда Frontera Strike модель игрока представляла собой технический костыль: визуально это была стопка коробок, заимствованная у противника. При этом анимация рук работала отдельно — они не были привязаны к основной модели. Главным визуальным багом стало несоответствие между тем, что игрок видел на экране, и тем, что отбрасывала тень. Тень не имела связи с «руками», что создавало эффект присутствия призрака, а не физического объекта.</p>
+<p><strong>Решение</strong><br>Чтобы устранить разрыв между визуальными элементами, мы полностью отказались от использования коробок. Вместо этого в текущий публичный билд была интегрирована полноценная модель робота. Это позволило привязать руки к единому скелету персонажа.</p>
+<p><strong>Результат</strong><br>Теперь руки, тело и тень работают как единая система. На скриншоте представлено сравнение: слева виден старый подход, справа — обновленный персонаж в футуристической тактической броне и гарнитуре. Теперь положение рук при стрельбе из пистолета корректно отображается в тенях.</p>
+<p>Попробовать новую сборку можно бесплатно по ссылке ниже.</p>
+<p><em>Written with AI assistance. The pictures are real screenshots of the game in development.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

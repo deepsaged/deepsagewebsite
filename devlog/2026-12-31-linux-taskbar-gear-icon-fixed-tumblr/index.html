@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bug Hunt: The Linux Taskbar Identity Crisis · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2026-12-31-linux-taskbar-gear-icon-fixed-tumblr/">
+<meta name="description" content="The Linux build of DEStrike was running into a minor identity crisis. Instead of our actual cover art, the taskbar was stubbornly displaying a generic gear icon. 
+
+It turns out the Linux packaging was">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · DEStrike</p><h1>Bug Hunt: The Linux Taskbar Identity Crisis</h1>
+
+
+<h3>Bug Report: Linux Taskbar Icon Mismatch</h3>
+<p><strong>The Issue</strong><br>While testing the latest public build of DEStrike on Linux, we noticed that the application window was displaying a generic gear icon in the taskbar rather than the intended game cover art. This caused a visual disconnect between the running application and the desktop environment.</p>
+<p><strong>The Cause</strong><br>Upon investigation, the issue was traced back to the Linux packaging process. The package was shipping without the specific icon asset linked to the executable. When the system couldn&#x27;t find a dedicated icon for the application, it defaulted to a generic gear icon. Our Linux icon was so minimalist it was basically just a piece of industrial hardware.</p>
+<p><strong>The Fix</strong><br>We updated the Linux packaging structure to include the correct icon file alongside the executable. We also ensured that the game is configured to reference this icon at launch, ensuring the taskbar icon and the game window are perfectly synchronized.</p>
+<p>This update is included in the current downloadable build. 🛠️</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>
