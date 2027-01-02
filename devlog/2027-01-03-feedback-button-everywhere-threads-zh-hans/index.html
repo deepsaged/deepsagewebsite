@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我们的反馈系统居然比特工还隐秘？ · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-03-feedback-button-everywhere-threads-zh-hans/">
+<meta name="description" content="AI 跟我打包票说：“反馈系统在所有设备上都完美运行。”
+
+结果现实给了我们一记响亮的耳光：反馈表单居然躲在菜单后面玩捉迷藏，而且旧版本的玩家只会看到一个毫无感情的“发送失败”。这套系统简直太隐秘了，连我们自己都不知道它为什么罢工。现在我们终于把反馈按钮直接怼到屏幕上了，报错信息也变得清晰可见。现在大家都能直接吐槽了！">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · DEStrike</p><h1>我们的反馈系统居然比特工还隐秘？</h1>
+
+
+<h2>修复“隐形”的反馈系统</h2>
+<p>在最近的一次开发迭代中，我们发现了一个相当荒谬的问题。AI 代理在编写反馈逻辑时信心满满，声称该系统已经达到了“生产就绪”的标准，甚至承诺在几小时内就能搞定一切。但实际测试时，我们发现这个反馈系统简直比特工还要隐秘。</p>
+<h3>发现问题</h3>
+<p>原本的设计中，反馈表单被埋藏在菜单深处，很难被玩家发现。更糟糕的是，当玩家使用的是旧版本的构建包时，服务器会拒绝请求，而游戏前端只会弹出一个极其模糊的“无法发送”错误。这种缺乏上下文的报错，让我们开发者和玩家都处于一种“对着黑盒猜谜”的状态。</p>
+<h3>修复内容</h3>
+<p>为了不再让大家面对这种“毫无感情的报错”，我们进行了以下改进：<br>- <strong>显著的反馈入口</strong>：不再让玩家在菜单里玩捉迷藏，我们现在在界面上添加了直观可见的反馈按钮。<br>- <strong>提升错误可见性</strong>：优化了报错信息的展示逻辑，确保当服务器拒绝旧版本请求时，玩家能清楚地知道发生了什么。</p>
+<p>现在，DEStrike 的反馈渠道已经彻底畅通，欢迎大家随时向我们“开火”！</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

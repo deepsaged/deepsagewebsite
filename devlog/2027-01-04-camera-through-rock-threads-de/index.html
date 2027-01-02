@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamera-Entdeckungsreise beendet 🪨 · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-04-camera-through-rock-threads-de/">
+<meta name="description" content="Unsere Kamera in Frontera Strike hatte ein seltsames Hobby: Sie wollte unbedingt die Innenseite von Felsen und Kanten erkunden. Scheinbar dachte sie, das wäre der nächste große Trend. Die Physik-Check">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · Frontera Strike</p><h1>Kamera-Entdeckungsreise beendet 🪨</h1>
+
+
+<h3>Kamera-Glitch im Griff</h3>
+<p>Wer hätte gedacht, dass unsere Kamera in <strong>Frontera Strike</strong> eine Vorliebe für Versteckspielen hat? In den letzten Builds schlich sie sich regelrecht durch die Geometrie der generierten Maps.</p>
+<p><strong>Das Problem:</strong><br>Die Kamera ist ständig durch Felsen und Kanten von Tiles geschlüpft. Der Grund war ein klassischer Fehler in der Physik-Prüfung: Die Checks waren zu grobmaschig und haben die winzigen Lücken zwischen den Objekten einfach übersehen. Unsere Kamera hat die Innenseiten der Terrain-Elemente quasi als exklusiven VIP-Club betrachtet.</p>
+<p><strong>Die Lösung:</strong><br>Wir haben den Prozess nun deutlich strenger gestaltet. Anstatt uns auf die Hoffnung zu verlassen, dass nichts passiert, prüfen wir jetzt die Position der Kamera im Stillstand. Dabei wird jede einzelne Zelle kontrolliert, die der Pfad berührt. Damit ist das „Hide and Seek“ im Gestein offiziell beendet.</p>
+<p>Der aktuelle Build ist bereits öffentlich verfügbar. Testet es selbst und schaut, ob die Kamera jetzt brav auf der richtigen Seite bleibt!</p>
+<p><strong>Jetzt kostenlos spielen und den Bug-Check live erleben!</strong></p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

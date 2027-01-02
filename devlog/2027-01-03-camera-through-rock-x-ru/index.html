@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Камера в Frontera Strike ушла в текстуры · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-03-camera-through-rock-x-ru/">
+<meta name="description" content="Наша камера в Frontera Strike внезапно увлеклась игрой в прятки внутри камней. Она находила микроскопические щели в геометрии и просто проваливалась внутрь. Исправили: теперь проверяем каждую клетку, ">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · Frontera Strike</p><h1>Камера в Frontera Strike ушла в текстуры</h1>
+
+
+<h3>Подвиги нашей камеры</h3>
+<p>В последней сборке Frontera Strike мы обнаружили, что наша камера обладает избыточным любопытством. Она буквально обожала путешествовать сквозь скалы и углы тайлов.</p>
+<p>Проблема заключалась в том, что физическая проверка пропускала слишком маленькие зазоры в генерации карт, и камера с радостью уходила в «закулисье» ландшафта. Мы, конечно, верили, что ИИ-агенты напишут нам идеальный код за пару часов, но вместо этого получили увлекательный баг-хантинг.</p>
+<p><strong>Как мы это исправили:</strong></p>
+<p>Мы пересмотрели подход к проверке позиции. Теперь мы не просто надеемся на удачу, а проверяем положение камеры в состоянии покоя и тщательно анализируем каждую клетку, которую затрагивает её путь. Теперь текстуры больше не являются для неё порталами в другое измерение.</p>
+<p>Попробуйте свежую версию игры прямо сейчас, чтобы убедиться, что камера больше не пытается спрятаться внутри камней! 🛠️</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

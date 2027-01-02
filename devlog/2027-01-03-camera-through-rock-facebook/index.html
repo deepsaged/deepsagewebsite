@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop the camera from playing hide and seek in the rocks · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-03-camera-through-rock-facebook/">
+<meta name="description" content="This week&#x27;s bug hunt was all about the camera. It turns out our camera was basically playing hide and seek inside the terrain geometry, clipping through rocks and tile corners whenever the physics che">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · Turing Strike</p><h1>Stop the camera from playing hide and seek in the rocks</h1>
+
+
+<h3>Devlog: Fixing the Geometry Hide-and-Seek</h3>
+<p>This week, we focused on a recurring issue where the camera would frequently clip through rocks and tile corners on our generated maps. It was a classic case of the physics check missing tiny gaps in the environment, allowing the viewpoint to slip into the terrain geometry.</p>
+<p>To solve this, we implemented a more rigorous check. Instead of relying on the previous method, we now test the camera&#x27;s position at rest and verify every single cell that the path touches. This ensures the camera stays outside of the solid objects, even in complexly generated layouts.</p>
+<p>We are still figuring out how to stop our AI coding agents from promising us &#x27;production-ready&#x27; stability in a matter of hours, but at least the camera is behaving itself now.</p>
+<p><strong>Turing Strike is available to download and play right now!</strong></p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

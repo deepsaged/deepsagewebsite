@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bug Hunt: The Infinite Microphone Glitch · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-02-the-microphone-that-waited-for-silence-facebook/">
+<meta name="description" content="The microphone in Frontera Strike was staying open indefinitely. The issue was that the game only measured ambient noise levels once at the start. If the room got louder later, the system incorrectly ">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · Frontera Strike</p><h1>Bug Hunt: The Infinite Microphone Glitch</h1>
+
+
+<h3>Devlog: Fixing the Infinite Mic Loop</h3>
+<p><strong>The Problem</strong><br>In the current build of Frontera Strike, the microphone input was failing to close. The logic was relying on a single calibration step: the game measured ambient noise levels exactly once at the start of the session. Because of this, the system had no way to adapt to changes in the environment. If any significant noise occurred after that initial measurement, the game incorrectly flagged the increased volume as continuous speech, keeping the microphone active indefinitely.</p>
+<p><strong>The Fix</strong><br>We have replaced the one-time calibration with continuous monitoring. The system now constantly tracks ambient noise levels throughout the session. This allows the game to accurately detect when audio input has ceased. The microphone now closes within 1.5 seconds after you stop talking, regardless of whether the room noise has changed.</p>
+<p>This update is included in the public build available for download right now. 🛠️</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

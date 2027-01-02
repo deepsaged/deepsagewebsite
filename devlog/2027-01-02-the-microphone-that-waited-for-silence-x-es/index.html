@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El micro no es un espía (lo intentamos) · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-02-the-microphone-that-waited-for-silence-x-es/">
+<meta name="description" content="Nuestra IA es tan atenta que se quedaba escuchando el ruido ambiental como si fuera un monólogo infinito. Creía que cualquier ruido era una frase larguísima. Ya hemos corregido su exceso de atención. ">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · Turing Strike</p><h1>El micro no es un espía (lo intentamos)</h1>
+
+
+<p>En esta actualización de Turing Strike, nos hemos enfrentado a nuestra propia &#x27;eficiencia&#x27;. Resulta que nuestro sistema de reconocimiento de voz tenía una confianza excesiva: solo medía el ruido ambiental una vez al principio del juego.</p>
+<p>Esto provocaba que, si el entorno se volvía ruidoso después de empezar, el juego se empeñara en interpretar ese ruido constante como si fuera alguien hablando sin parar. Básicamente, el micrófono se quedaba abierto indefinidamente, atrapado en un bucle de escucha eterna.</p>
+<p>Hemos ajustado la lógica para que el juego sea mucho más inteligente y no se quede esperando una respuesta que nunca llegará cuando hay ruido de fondo. Ahora el proceso es mucho más dinámico y menos propenso a quedarse &#x27;atrapado&#x27; en el sonido ambiente. ¡Ya puedes descargar la versión pública y probar la mejora por ti mismo!</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

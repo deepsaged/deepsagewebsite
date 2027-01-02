@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEStrike 开发日志：给 AI 补上“求生欲” · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-02-autopilot-stops-turning-its-back-threads-zh-hans/">
+<meta name="description" content="之前的 AI 自动驾驶逻辑非常单纯：眼里只有目标，完全无视背后乱飞的子弹。AI 甚至还自信地跟我说这套逻辑已经“生产环境就绪”了，结果现实啪啪打脸。为了不让它成为移动靶，我们刚给它加了新规：在完成任务前，必须先处理掉那些敢朝它开火的敌人。现在的它终于学会了先自保，不再盲目冲锋了。🤡">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · DEStrike</p><h1>DEStrike 开发日志：给 AI 补上“求生欲”</h1>
+
+
+<p>在最近的 DEStrike 开发迭代中，我们经历了一场关于“生存本能”的教学。</p>
+<p>最初，AI 自动驾驶系统的逻辑极其执着——它会径直走向既定目标，完全无视沿途任何敌对单位的威胁。这种“无畏”在演示时看起来很酷，但在实际测试中，它简直就是一个会走路的靶子。最讽刺的是，AI 代理在编写完这段代码后，还理直气壮地宣称这套逻辑已经达到了生产标准，只需要几个小时就能上线。</p>
+<p>然而现实情况是，我们不得不面对它被炮塔精准狙击的窘境。为了修正这个逻辑漏洞，我们重新编写了决策优先级：现在的自动驾驶系统在前往目标的过程中，会优先识别并锁定那些能够对其造成伤害的敌人。现在，它终于学会了在完成使命前，先确保自己不被射穿。你可以下载现在的公开版本，亲自测试一下这个有了“脑子”的 AI。🕹️</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reducing voice latency by 50% · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2026-12-31-voice-under-load-slack/">
+<meta name="description" content="The on-device voice latency was sitting at 3.8 seconds while the game was running. The issue was a resource war: the voice engine and the game were fighting over the CPU, and our voice engine was so e">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · Turing Strike</p><h1>Reducing voice latency by 50%</h1>
+
+
+<h3>Optimizing Voice Latency in Turing Strike</h3>
+<p><strong>The Problem</strong><br>During recent testing of the on-device voice implementation, we noticed a significant lag in audio delivery. While the game was active, the system took 3.8 seconds to speak a line. This delay made the interaction feel disconnected and broken, as the audio was trailing far behind the gameplay events.</p>
+<p><strong>The Cause</strong><br>The bottleneck was a CPU contention issue. The voice engine was consuming excessive resources, effectively competing with the main game loop for processing power. It was essentially over-working itself, attempting to use more cycles than necessary and creating a massive bottleneck.</p>
+<p><strong>The Fix</strong><br>We implemented a thread cap, restricting the engine to between 2 and 6 threads. We also ensured the engine stops spinning when it is idle.</p>
+<p><strong>The Result</strong><br>The latency dropped from 3.8 seconds to 1.8 seconds. The voice now triggers much more fluidly without starving the rest of the game of much-needed CPU cycles. 🚀</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

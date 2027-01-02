@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The lawnmower is now a dialogue option · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-03-the-microphone-that-waited-for-silence-bluesky/">
+<meta name="description" content="Our AI agent thought &#x27;always listening&#x27; was a feature. If your neighbor started mowing, DEStrike would just sit there, convinced it was part of a very long, noisy conversation. It finally learned when">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · DEStrike</p><h1>The lawnmower is now a dialogue option</h1>
+
+
+<h2>The Great Lawn Mower Incident</h2>
+<p>In our quest to build DEStrike with minimal human intervention, we accidentally built a game that is far too polite to interrupt anyone.</p>
+<p>We discovered a bug where the microphone would stay open indefinitely. The logic was simple (and flawed): the game measured the ambient noise levels exactly once at the very start of the session. If you started in a quiet room and then someone decided to use a vacuum or a lawnmower, the game would simply stay stuck in &#x27;listening mode,&#x27; incorrectly identifying the sudden spike in background noise as continuous speech.</p>
+<p>Our AI coding agent seemed to think that being perpetually attentive to background noise was a premium feature. It wasn&#x27;t.</p>
+<p>We have now implemented a much more sensible approach. The game now actively monitors noise levels to detect when a conversation has actually ended. It now closes the mic within 1.5 seconds if the room gets loud, or 0.8 seconds after you finish speaking in a quiet environment. No more accidental eavesdropping on your neighbors.</p>
+<p>Download the latest public build of DEStrike for free and test the silence yourself!</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

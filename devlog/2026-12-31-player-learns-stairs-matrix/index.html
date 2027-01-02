@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEStrike: Our soldier can finally walk up a curb · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2026-12-31-player-learns-stairs-matrix/">
+<meta name="description" content="Big milestone for DEStrike: our soldier can finally walk up a curb. Before this, any ledge even 0.25m high acted like an impenetrable wall. You could take on a fortress, but a tiny 25cm bump would sto">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · DEStrike</p><h1>DEStrike: Our soldier can finally walk up a curb</h1>
+
+
+<h2>Movement Update: Navigating Obstacles</h2>
+<p>In the latest playable build of <strong>DEStrike</strong>, we have addressed a significant movement limitation that was making terrain navigation feel clunky and frustrating.</p>
+<h3>The Problem</h3>
+<p>Previously, the collision logic for our soldier was far too sensitive. Any ledge or elevation change, even as small as 0.25m, was treated as a solid wall. While you could navigate downward without issue, any upward movement towards a small bump or curb resulted in the player being completely blocked. This made the environment feel much more jagged and restrictive than intended.</p>
+<h3>The Fix</h3>
+<p>We have implemented a new step-up mechanic. The soldier now possesses the ability to automatically step up obstacles up to a height of 0.35m. This change allows for much smoother traversal over small debris, curbs, and uneven ground, making the battlefield feel more fluid and less like a series of tiny, impassable barriers.</p>
+<p>While the process of teaching an AI agent to handle basic physics involves some... interesting experimental failures, the current build is much more playable.</p>
+<p><strong>Download the latest build of DEStrike for free and test the new movement yourself!</strong></p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

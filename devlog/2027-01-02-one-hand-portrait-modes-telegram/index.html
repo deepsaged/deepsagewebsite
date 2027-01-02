@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEStrike: Portrait mode and semi-auto controls are live · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-02-one-hand-portrait-modes-telegram/">
+<meta name="description" content="The original build of DEStrike required holding the phone sideways with both thumbs. We realized that for a mobile experience, a vertical orientation is much more practical.
+
+DEStrike now supports por">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · DEStrike</p><h1>DEStrike: Portrait mode and semi-auto controls are live</h1>
+
+
+<h3>Devlog: Improving Mobile Accessibility</h3>
+<p>In the initial iterations of <strong>DEStrike</strong>, the control scheme was strictly locked to a landscape orientation. This required a two-handed grip that, while functional, lacked the convenience expected from a quick-play mobile title. We identified that a vertical layout would significantly lower the barrier to entry for players on the move.</p>
+<p><strong>The Change</strong><br>We have refactored the UI and input handling to support <strong>portrait mode by default</strong>. This allows for comfortable one-handed play during short sessions.</p>
+<p><strong>New Control Logic</strong><br>To complement the vertical layout, we implemented two new &#x27;half autopilot&#x27; modes designed to reduce the mechanical load on the player:<br>*   <strong>&#x27;Only Run&#x27;</strong>: The game handles all firing logic, while the player focuses solely on navigation.<br>*   <strong>&#x27;Only Fire&#x27;</strong>: The game manages movement patterns, allowing the player to focus entirely on targeting.</p>
+<p>We implemented these features to make the gameplay loop more flexible. We might have relied a bit too much on the AI&#x27;s suggestion that we should make the game easier for our own tired thumbs, but the result is a much more accessible build. 🕹️</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>

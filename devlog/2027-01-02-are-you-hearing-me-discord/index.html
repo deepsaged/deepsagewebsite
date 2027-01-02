@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our AI is way too eager to start conversations · DeepSage devlog</title><link rel="canonical" href="https://deepsage.com/devlog/2027-01-02-are-you-hearing-me-discord/">
+<meta name="description" content="Our AI coding agent is way too eager to start conversations. It actually calibrated the listening timer to the first 0.3 seconds of the session, meaning the game started listening before the &#x27;mic read">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=a7629b08b9">
+<script src="/assets/js/generated/6af1da928bcbbb97.js"></script>
+<script src="/assets/js/generated/3be2650171b52938.js"></script>
+<script>
+    window.dsLangUrls = {"de": "https://deepsage.com/de/", "en": "https://deepsage.com/", "es": "https://deepsage.com/es/", "hi": "https://deepsage.com/hi/", "ru": "https://deepsage.com/ru/", "uk": "https://deepsage.com/uk/", "zh-Hans": "https://deepsage.com/zh-Hans/"};
+    window.dsCurrentLang = "en";
+  </script>
+<script src="/assets/js/lang-preference.js"></script>
+<script src="/assets/js/ab-experiments.js"></script>
+<script src="/assets/js/engagement.js" defer></script>
+<script src="/assets/js/generated/4825b2fceb6e69fa.js"></script>
+</head><body><section class="page-container"><div class="page-content" style="max-width:760px;margin:0 auto">
+<div class="page-header"><a href="/" class="page-logo-link" aria-label="DeepSage home">
+<img class="page-logo" src="/assets/logo.webp" alt="DeepSage" width="1628" height="351"></a></div>
+<article class="article-body"><p class="article-kicker">Devlog · Frontera Strike</p><h1>Our AI is way too eager to start conversations</h1>
+
+
+<h2>Bug Hunt: The Eager Agent and the German Language Glitch</h2>
+<p>In our latest push for <strong>Frontera Strike</strong>, we had to reign in our AI coding agent. It turns out the agent was a bit too ambitious with the timing logic. It calibrated the listening timer to the first 0.3 seconds of the session, which created a hilarious loop of chaos: the game was literally trying to listen to the player at the exact same moment the &#x27;mic ready&#x27; beep was playing. It was essentially eavesdropping on its own startup signal.</p>
+<p>On top of the timing issues, we discovered a significant decoding error. The system was attempting to process player responses in various native languages using a German decoding model. Unless you were planning on speaking German to the game, your inputs were essentially lost in translation.</p>
+<p>We have pushed a fix to the public build that corrects the listening calibration and ensures native languages are handled correctly. The build is live and ready for you to test right now! 🛠️</p>
+<p><em>Written with AI assistance.</em></p>
+<p><a href="/games/">DeepSage games</a> · <a href="/">deepsage.com</a></p>
+</article></div></section></body></html>
